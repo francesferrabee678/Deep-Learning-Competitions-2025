@@ -26,7 +26,7 @@ Each image belonged to one of 20 possible classes, and the goal was to achieve t
 ### Code
 
 Here is my code for the competition:
-[Deep learning challenge 1](https://github.com/francesferrabee678/Deep-learning-competitions-2025/blob/main/Deep%20learning%20challenge%201.ipynb])
+[Deep learning challenge 1](https://github.com/francesferrabee678/Deep-learning-competitions-2025/Deep learning challenge 1.ipynb)
 
 ## Weather Forecasting Competition
 
