@@ -53,4 +53,4 @@ The evaluation metric was **Mean Absolute Scaled Error (MASE)**. In this case, l
 
 Here is my code for the competition:
 
-[Add your notebook link here]
+[Deep learning challenge 2](https://github.com/francesferrabee678/Deep-learning-competitions-2025/blob/main/Deep%20learning%20challenge%202.ipynb)
